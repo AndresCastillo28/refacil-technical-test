@@ -1,0 +1,11 @@
+node_modules
+dist
+test
+k8s
+coverage
+.git
+.gitignore
+.env
+*.md
+.vscode
+.idea
